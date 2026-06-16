@@ -1,0 +1,21 @@
+﻿;Bobot (w);Pilih (z);Constraint Maks;;;;;
+AAPL;0.394778451;1;-0.605221549;;Target Return;0.0748;;(Berdasarkan perhitungan inflasi + 3%)
+NVDA;0.06;1;-0.94;;Portfolio Return;0.145786028;;
+MSFT;0.44388314;1;-0.55611686;;Portfolio Variance;0.059766629;;
+AMZN;0;0;0;;Total Alokasi;100000000;;
+GOOGL;0;0;0;;;;;
+GOOG;0.061338409;1;-0.938661591;;;;;
+2330.TW;0.04;1;-0.96;;;;;
+META;0;0;0;;;;;
+AVGO;0;0;0;;;;;
+TSLA;0;0;0;;;;;
+Sum;1;5;;;;;;
+;;;;;;;;
+;;;;;;;;
+Alokasi Dana Untuk 5 Saham Terpilih;;;;;;;;
+SAHAM;Bobot;Alokasi;;;;;;
+AAPL;0.394778451;39477845.1;;;;;;
+NVDA;0.06;6000000;;;;;;
+MSFT;0.44388314;44388313.97;;;;;;
+GOOG;0.061338409;6133840.948;;;;;;
+2330.TW;0.04;4000000;;;;;;
